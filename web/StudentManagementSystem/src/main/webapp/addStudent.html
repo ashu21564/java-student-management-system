@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Student</title>
+
+<style>
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+}
+
+/* Navbar */
+.navbar{
+    background:#333;
+    padding:12px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+    font-weight:bold;
+}
+
+/* Center form */
+.wrapper{
+    display:flex;
+    justify-content:center;
+    margin-top:60px;
+}
+
+/* Form box */
+.form-container{
+    width:350px;
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.2);
+}
+
+.form-container h2{
+    text-align:center;
+}
+
+/* Inputs */
+input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    box-sizing:border-box;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:12px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:4px;
+    font-size:16px;
+}
+
+button:hover{
+    background:#45a049;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<a href="index.html">Home</a>
+<a href="addStudent.html">Add Student</a>
+<a href="ViewStudents">View Students</a>
+</div>
+
+<div class="wrapper">
+
+<div class="form-container">
+
+<h2>Add Student</h2>
+
+<form action="AddStudent" method="post">
+
+Name:<br>
+<input type="text" name="name">
+
+Email:<br>
+<input type="email" name="email">
+
+Course:<br>
+<input type="text" name="course"><br><br>
+
+<button type="submit">Add Student</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
